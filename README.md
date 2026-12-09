@@ -19,6 +19,28 @@ No build step, backend, API key or internet connection is required. For GitHub P
 - Import weighted household cohorts from CSV or JSON; export population and household forecasts and project configurations.
 - Embedded research register and historical calculation archive.
 
+## Interface preview
+
+### Household forecast
+
+![Household forecast workspace](screenshots/household-forecast.webp)
+
+### Population model
+
+![Population cohort modeling workspace — illustrative sample, not national population estimates](screenshots/population-model.webp)
+
+### Editable assumptions
+
+![Editable research assumptions workspace](screenshots/editable-assumptions.webp)
+
+### Research data register
+
+![Research data register workspace](screenshots/research-data-register.webp)
+
+### Methodology and limitations
+
+![Methodology and limitations workspace](screenshots/methodology-and-limitations.webp)
+
 ## Data files
 
 | File | Purpose |
