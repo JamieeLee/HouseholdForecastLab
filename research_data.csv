@@ -1,0 +1,68 @@
+metric,value,unit,vintage,status,source
+Federal minimum wage,7.25,USD/hour,Since 2009,Official,https://www.dol.gov/agencies/whd/minimum-wage
+Inflation-adjusted minimum wage,11.36,USD/hour,"Conversation estimate, 2026",Archived estimate,https://www.bls.gov/cpi/
+Original wage,20,USD/hour,Model,Assumption,
+Median weekly earnings,1232,USD/week,2026 Q3,Official,https://www.bls.gov/news.release/archives/wkyeng_10212026.htm
+Median equivalent,30.8,USD/hour,40-hour conversion,Derived,https://www.bls.gov/news.release/archives/wkyeng_10212026.htm
+Mean private hourly earnings,38.1,USD/hour,Nov 2026,Official,https://www.bls.gov/news.release/archives/empsit_12042026.htm
+Mean private workweek,34.4,hours/week,Nov 2026,Official,https://www.bls.gov/news.release/archives/empsit_12042026.htm
+Production/nonsupervisory hourly,32.86,USD/hour,Nov 2026,Official,https://www.bls.gov/news.release/archives/empsit_12042026.htm
+Annual wage growth (original),3.1,%,Conversation snapshot,Archived input,https://www.bls.gov/news.release/archives/empsit_12042026.htm
+Annual wage growth (Nov 2026),3,%,Nov 2026,Official,https://www.bls.gov/news.release/archives/empsit_12042026.htm
+Landing Standby,1595,USD/month,Conversation quote,Archived provider input,https://www.hellolanding.com/
+Landing membership,299,USD/year,Conversation quote,Archived provider input,https://www.hellolanding.com/
+Furnished one-bedroom model,1600,USD/month,Model,Assumption,
+Furnished two-bedroom model,2400,USD/month,Model,Assumption,
+Furnished three-bedroom model,2500,USD/month,Model,Assumption,
+Furnished 1BR Denver quote,2052,USD/month,Oct 2026 conversation,Archived provider input,https://www.hellolanding.com/
+Furnished 2BR Dallas low quote,2349,USD/month,Oct 2026 conversation,Archived provider input,https://www.hellolanding.com/
+Furnished 2BR Dallas high quote,2541,USD/month,Oct 2026 conversation,Archived provider input,https://www.hellolanding.com/
+Furnished 3BR Houston quote,2448,USD/month,Oct 2026 conversation,Archived provider input,https://www.hellolanding.com/
+ACS median gross rent,1487,USD/month,2024 ACS,Official; includes utilities,https://www.census.gov/newsroom/press-releases/2025/acs-1-year-estimates.html
+ACS median owner costs with mortgage,2035,USD/month,2024 ACS,Official; includes utilities,https://www.census.gov/newsroom/press-releases/2025/acs-1-year-estimates.html
+BLS mean housing expenditure,27790,USD/year,2025,"Official; broad category, not mortgage payment",https://www.bls.gov/news.release/cesan.htm
+BLS mean transportation expenditure,13492,USD/year,2025,Official; all consumer units,https://www.bls.gov/news.release/cesan.htm
+Cloud PC,84,USD/person/month,Conversation model,Archived provider input,https://www.microsoft.com/en-us/windows-365/business/compare-plans-pricing
+Terminal rental,20,USD/person/month,Model,Illustrative,
+Phone rental,25,USD/person/month,Model,Illustrative,
+Phone service,30,USD/person/month,Model,Illustrative,
+TV rental,25,USD/household/month,Model,Illustrative,
+Optional portable internet,80,USD/month,Model; excluded if included,Illustrative,
+Optional furniture rental,200,USD/month,Model; excluded if included,Illustrative,
+Uber ride,24.3,USD/trip,Conversation quote,Archived market input,
+Uber One,9.99,USD/month,Conversation quote,Archived provider input,https://www.uber.com/us/en/u/uber-one/
+Gaming block,11.99,USD/50 hours,Conversation quote,Archived hypothetical input,https://www.xbox.com/en-US/cloud-gaming
+Game purchase,99.99,USD/title,Conversation model,Illustrative,
+"Food at home, four people",8912,USD/year,2025 CE,Official,https://fred.stlouisfed.org/release/tables?eid=1215992&rid=479
+"Food away, four people",6139,USD/year,2025 CE,Official,https://fred.stlouisfed.org/release/tables?eid=1215992&rid=479
+"Apparel, four people",2816,USD/year,2025 CE,Conversation data,https://fred.stlouisfed.org/release/tables?eid=1215992&rid=479
+"Food + clothing, 1 people",6662,USD/year,2025 conversation inputs,Archived size-specific input,https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+"Food + clothing, 2 people",12342,USD/year,2025 conversation inputs,Archived size-specific input,https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+"Food + clothing, 3 people",15007,USD/year,2025 conversation inputs,Archived size-specific input,https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+"Food + clothing, 4 people",17867,USD/year,2025 conversation inputs,Archived size-specific input,https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+"Food + clothing, 5 people",21907,USD/year,2025 conversation inputs,Archived size-specific input,https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error.htm
+After-school care,124.1,USD/child/week,2025 survey,Survey mean among paying families,https://afterschoolalliance.org/AA3PM/landing/
+School weeks,36,weeks/year,Model,Assumption,
+Remote days,60,workdays/year,Model,Assumption,
+Child support median owed,4816,USD/year,2022 Census,Archived benchmark,https://www.census.gov/library/publications/2025/demo/p60-285.html
+Child support average owed,6390,USD/year,2022 Census,Archived benchmark,https://www.census.gov/library/publications/2025/demo/p60-285.html
+Child support mean received,4106,USD/year,2022 Census,Archived benchmark,https://www.census.gov/library/publications/2025/demo/p60-285.html
+No support received,24.5,% of those owed,2022 Census,Archived benchmark,https://www.census.gov/library/publications/2025/demo/p60-285.html
+Housing inflation,2.8,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Transport inflation,2.7,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Groceries inflation,1.8,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Dining inflation,3.5,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Clothing inflation,3.4,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Tech/services inflation,3.1,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Overall inflation,3.7,%/year,Sep 2026 conversation,Archived rate; scenario input,https://www.bls.gov/cpi/
+Disney+ Premium hike 2025,18.8,%,2025 conversation,Archived example,
+Disney+ Premium hike 2026,13.2,%,2026 conversation,Archived example,
+Netflix Premium hike,8,%,2026 conversation,Archived example,
+Spotify Premium hike,8.3,%,2026 conversation,Archived example,
+Streaming average price hike,14,%,2025–26 conversation,Archived example,
+Windows 365 price cut,-20,%,May 2026 conversation,Archived example,https://www.microsoft.com/en-us/windows-365/business/compare-plans-pricing
+Federal joint standard deduction,32200,USD/year,2026,Official,https://www.irs.gov/irb/2025-45_IRB
+Federal single standard deduction,16100,USD/year,2026,Official,https://www.irs.gov/irb/2025-45_IRB
+Head of household standard deduction,24150,USD/year,2026,Official,https://www.irs.gov/irb/2025-45_IRB
+Child tax credit,2200,USD/qualifying child,2026,Official,https://www.irs.gov/irb/2025-45_IRB
+Refundable child credit cap,1700,USD/qualifying child,2026,Official,https://www.irs.gov/irb/2025-45_IRB

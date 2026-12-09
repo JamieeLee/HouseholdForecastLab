@@ -1,0 +1,3 @@
+label,weight,type,kids,wage1,wage2,hours1,hours2,weeks,remoteDays,careKids,support,otherIncome,visitation,gamingHours,gamePurchases,extraMonthly
+Example married household,100,married,2,20,20,40,40,52,60,0,0,0,0,0,0,0
+Example custodial parent,50,single,1,30.8,0,40,0,52,0,0,4106,0,0,0,0,0

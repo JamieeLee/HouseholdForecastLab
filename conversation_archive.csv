@@ -1,0 +1,151 @@
+scenario,value,measure
+"Initial family, no food/clothing",62145.48,annual expense
+"Family, food/clothing added",80012.48,annual expense
+"Family, devices added",83912.48,annual expense
+Original gross income,83200,annual gross
+23% withholding scenario,19848.48,annual deficit
+Federal and payroll taxes,7588.8,annual tax
+Net family income,75611.2,annual net
+No remote work,8301.28,annual deficit
+60 remote days savings,2916,annual savings
+Remote work baseline,80996.48,annual expense
+Remote work baseline,5385.28,annual deficit
+One child after-school,4467.6,annual cost
+Two children after-school,8935.2,annual cost
+Two children care (historical credit estimate),12220.48,annual deficit; historical tax estimate may differ
+Single adult,43353,annual expense; earlier model
+"Single parent, 1 child",57625,annual expense; earlier model
+"Single parent, 2 children",62198,annual expense; earlier model
+"Single parent, 3 children",68166,annual expense; earlier model
+"Couple, no children",63771,annual expense; earlier model
+"Couple, 1 child",75028,annual expense; earlier model
+"Couple, 2 children",80996,annual expense; earlier model
+"Couple, 3 children",86944,annual expense; earlier model
+"Divorced, 2 children",111349,annual expense; earlier model
+"Single, no kids / $20/h",-7747,annual balance; earlier model
+"Single, no kids / median",10302,annual balance; earlier model
+"Single, no kids / mean actual hours",13423,annual balance; earlier model
+"Single, no kids / mean 40h",21228,annual balance; earlier model
+"Single, 1 child / $20/h",-17156,annual balance; earlier model
+"Single, 1 child / median",-698,annual balance; earlier model
+"Single, 1 child / mean actual hours",2588,annual balance; earlier model
+"Single, 1 child / mean 40h",11503,annual balance; earlier model
+"Single, 2 children / $20/h",-17539,annual balance; earlier model
+"Single, 2 children / median",-3071,annual balance; earlier model
+"Single, 2 children / mean actual hours",215,annual balance; earlier model
+"Single, 2 children / mean 40h",9130,annual balance; earlier model
+"Single, 3 children / $20/h",-20392,annual balance; earlier model
+"Single, 3 children / median",-6839,annual balance; earlier model
+"Single, 3 children / mean actual hours",-3553,annual balance; earlier model
+"Single, 3 children / mean 40h",5362,annual balance; earlier model
+Married one earner 0 children / $20/h,-13463,annual balance; earlier model
+Married one earner 0 children / median,4894,annual balance; earlier model
+Married one earner 0 children / mean actual hours,8180,annual balance; earlier model
+Married one earner 0 children / mean 40h,17095,annual balance; earlier model
+Married one earner 1 child / $20/h,-22678,annual balance; earlier model
+Married one earner 1 child / median,-7079,annual balance; earlier model
+Married one earner 1 child / mean actual hours,-3793,annual balance; earlier model
+Married one earner 1 child / mean 40h,5122,annual balance; earlier model
+Married one earner 2 children / $20/h,-24147,annual balance; earlier model
+Married one earner 2 children / median,-10460,annual balance; earlier model
+Married one earner 2 children / mean actual hours,-7561,annual balance; earlier model
+Married one earner 2 children / mean 40h,1354,annual balance; earlier model
+Married one earner 3 children / $20/h,-27480,annual balance; earlier model
+Married one earner 3 children / median,-13293,annual balance; earlier model
+Married one earner 3 children / mean actual hours,-10869,annual balance; earlier model
+Married one earner 3 children / mean 40h,-2394,annual balance; earlier model
+Married two earners 0 children / $20/h,7440,annual balance; earlier model
+Married two earners 0 children / median,43539,annual balance; earlier model
+Married two earners 0 children / mean actual hours,49780,annual balance; earlier model
+Married two earners 0 children / mean 40h,65390,annual balance; earlier model
+Married two earners 1 child / $20/h,-1617,annual balance; earlier model
+Married two earners 1 child / median,34482,annual balance; earlier model
+Married two earners 1 child / mean actual hours,40723,annual balance; earlier model
+Married two earners 1 child / mean 40h,56333,annual balance; earlier model
+Married two earners 2 children / $20/h,-5385,annual balance; earlier model
+Married two earners 2 children / median,30714,annual balance; earlier model
+Married two earners 2 children / mean actual hours,36955,annual balance; earlier model
+Married two earners 2 children / mean 40h,52565,annual balance; earlier model
+Married two earners 3 children / $20/h,-9133,annual balance; earlier model
+Married two earners 3 children / median,26966,annual balance; earlier model
+Married two earners 3 children / mean actual hours,33207,annual balance; earlier model
+Married two earners 3 children / mean 40h,48817,annual balance; earlier model
+Unmarried one earner 0 children / $20/h,-15335,annual balance; earlier model
+Unmarried one earner 0 children / median,2714,annual balance; earlier model
+Unmarried one earner 0 children / mean actual hours,5835,annual balance; earlier model
+Unmarried one earner 0 children / mean 40h,13640,annual balance; earlier model
+Unmarried one earner 1 child / $20/h,-24645,annual balance; earlier model
+Unmarried one earner 1 child / median,-8187,annual balance; earlier model
+Unmarried one earner 1 child / mean actual hours,-4901,annual balance; earlier model
+Unmarried one earner 1 child / mean 40h,4014,annual balance; earlier model
+Unmarried one earner 2 children / $20/h,-26423,annual balance; earlier model
+Unmarried one earner 2 children / median,-11955,annual balance; earlier model
+Unmarried one earner 2 children / mean actual hours,-8669,annual balance; earlier model
+Unmarried one earner 2 children / mean 40h,246,annual balance; earlier model
+Unmarried one earner 3 children / $20/h,-29256,annual balance; earlier model
+Unmarried one earner 3 children / median,-15703,annual balance; earlier model
+Unmarried one earner 3 children / mean actual hours,-12417,annual balance; earlier model
+Unmarried one earner 3 children / mean 40h,-3502,annual balance; earlier model
+Unmarried two earners 0 children / $20/h,7440,annual balance; earlier model
+Unmarried two earners 0 children / median,43539,annual balance; earlier model
+Unmarried two earners 0 children / mean actual hours,49780,annual balance; earlier model
+Unmarried two earners 0 children / mean 40h,65390,annual balance; earlier model
+Unmarried two earners 1 child / $20/h,1047,annual balance; earlier model
+Unmarried two earners 1 child / median,35554,annual balance; earlier model
+Unmarried two earners 1 child / mean actual hours,41961,annual balance; earlier model
+Unmarried two earners 1 child / mean 40h,58680,annual balance; earlier model
+Unmarried two earners 2 children / $20/h,-732,annual balance; earlier model
+Unmarried two earners 2 children / median,31786,annual balance; earlier model
+Unmarried two earners 2 children / mean actual hours,38193,annual balance; earlier model
+Unmarried two earners 2 children / mean 40h,54912,annual balance; earlier model
+Unmarried two earners 3 children / $20/h,-3565,annual balance; earlier model
+Unmarried two earners 3 children / median,28038,annual balance; earlier model
+Unmarried two earners 3 children / mean actual hours,34445,annual balance; earlier model
+Unmarried two earners 3 children / mean 40h,51164,annual balance; earlier model
+Divorced 1 child / $20/h,-34503,annual balance; earlier model
+Divorced 1 child / median,5,annual balance; earlier model
+Divorced 1 child / mean actual hours,6411,annual balance; earlier model
+Divorced 1 child / mean 40h,23131,annual balance; earlier model
+Divorced 2 children / $20/h,-37227,annual balance; earlier model
+Divorced 2 children / median,-4311,annual balance; earlier model
+Divorced 2 children / mean actual hours,2260,annual balance; earlier model
+Divorced 2 children / mean 40h,20089,annual balance; earlier model
+Divorced 3 children / $20/h,-40011,annual balance; earlier model
+Divorced 3 children / median,-9084,annual balance; earlier model
+Divorced 3 children / mean actual hours,-2513,annual balance; earlier model
+Divorced 3 children / mean 40h,15316,annual balance; earlier model
+Single adult / federal minimum,-29086,annual balance; earlier model
+Single adult / adjusted minimum,-22285,annual balance; earlier model
+"Single parent, 1 child / federal minimum",-37572,annual balance; earlier model
+"Single parent, 1 child / adjusted minimum",-29677,annual balance; earlier model
+"Single parent, 2 children / federal minimum",-40353,annual balance; earlier model
+"Single parent, 2 children / adjusted minimum",-29892,annual balance; earlier model
+"Single parent, 3 children / federal minimum",-45566,annual balance; earlier model
+"Single parent, 3 children / adjusted minimum",-34945,annual balance; earlier model
+"Married, no children / federal minimum",-35919,annual balance; earlier model
+"Married, no children / adjusted minimum",-21635,annual balance; earlier model
+"Married, 1 child / federal minimum",-41049,annual balance; earlier model
+"Married, 1 child / adjusted minimum",-28837,annual balance; earlier model
+"Married, 2 children / federal minimum",-42428,annual balance; earlier model
+"Married, 2 children / adjusted minimum",-30534,annual balance; earlier model
+"Married, 3 children / federal minimum",-46712,annual balance; earlier model
+"Married, 3 children / adjusted minimum",-33367,annual balance; earlier model
+"Unmarried, 2 children / federal minimum",-44884,annual balance; earlier model
+"Unmarried, 2 children / adjusted minimum",-27622,annual balance; earlier model
+"Divorced, 2 children / federal minimum",-71242,annual balance; earlier model
+"Divorced, 2 children / adjusted minimum",-55453,annual balance; earlier model
+Custodial parent 1 child / no support,-698,annual balance; historical scenario
+Custodial parent 1 child / average received,3408,annual balance; historical scenario
+Custodial parent 1 child / average owed,5692,annual balance; historical scenario
+Custodial parent 2 children / no support,-3071,annual balance; historical scenario
+Custodial parent 2 children / average received,1035,annual balance; historical scenario
+Custodial parent 2 children / average owed,3319,annual balance; historical scenario
+Custodial parent 3 children / no support,-6839,annual balance; historical scenario
+Custodial parent 3 children / average received,-2733,annual balance; historical scenario
+Custodial parent 3 children / average owed,-449,annual balance; historical scenario
+Noncustodial median wage / median support,5486,annual balance; historical scenario
+Noncustodial median wage / average support,3912,annual balance; historical scenario
+Noncustodial median wage / average support + visitation room,-5688,annual balance; historical scenario
+Ordinary inflation / year 10 (earlier forecast),-3835,annual balance; historical scenario
+10% tech inflation / year 10 (earlier forecast),-13645,annual balance; historical scenario
+No wage increases / year 10 (earlier forecast),-30830,annual balance; historical scenario

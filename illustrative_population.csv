@@ -1,0 +1,186 @@
+label,weight,type,kids,wage1,wage2,hours1,hours2,weeks,remoteDays,careKids,support,otherIncome,visitation,gamingHours,gamePurchases,extraMonthly
+single · 0 kids · 1 earner(s) · $7.25/h,1,single,0,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $7.25/h · pays support / visitation,1,single,0,7.25,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 0 kids · 1 earner(s) · $11.36/h,1,single,0,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $11.36/h · pays support / visitation,1,single,0,11.36,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 0 kids · 1 earner(s) · $20/h,1,single,0,20,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $20/h · pays support / visitation,1,single,0,20,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 0 kids · 1 earner(s) · $30.8/h,1,single,0,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $30.8/h · pays support / visitation,1,single,0,30.8,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 0 kids · 1 earner(s) · $32.86/h,1,single,0,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $32.86/h · pays support / visitation,1,single,0,32.86,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 0 kids · 1 earner(s) · $38.1/h,1,single,0,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,single,0,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+single · 0 kids · 1 earner(s) · $38.1/h · pays support / visitation,1,single,0,38.1,0,40,0,52,0,0,-6390,0,1,0,0,0
+single · 1 kids · 1 earner(s) · $7.25/h,1,single,1,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $7.25/h · receives support,1,single,1,7.25,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $11.36/h,1,single,1,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $11.36/h · receives support,1,single,1,11.36,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $20/h,1,single,1,20,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $20/h · receives support,1,single,1,20,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $30.8/h,1,single,1,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $30.8/h · receives support,1,single,1,30.8,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $32.86/h,1,single,1,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $32.86/h · receives support,1,single,1,32.86,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $38.1/h,1,single,1,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,single,1,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+single · 1 kids · 1 earner(s) · $38.1/h · receives support,1,single,1,38.1,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $7.25/h,1,single,2,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $7.25/h · receives support,1,single,2,7.25,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $11.36/h,1,single,2,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $11.36/h · receives support,1,single,2,11.36,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $20/h,1,single,2,20,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $20/h · receives support,1,single,2,20,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $30.8/h,1,single,2,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $30.8/h · receives support,1,single,2,30.8,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $32.86/h,1,single,2,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $32.86/h · receives support,1,single,2,32.86,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $38.1/h,1,single,2,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,single,2,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+single · 2 kids · 1 earner(s) · $38.1/h · receives support,1,single,2,38.1,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $7.25/h,1,single,3,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $7.25/h · receives support,1,single,3,7.25,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $11.36/h,1,single,3,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $11.36/h · receives support,1,single,3,11.36,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $20/h,1,single,3,20,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $20/h · receives support,1,single,3,20,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $30.8/h,1,single,3,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $30.8/h · receives support,1,single,3,30.8,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $32.86/h,1,single,3,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $32.86/h · receives support,1,single,3,32.86,0,40,0,52,0,0,4106,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $38.1/h,1,single,3,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,single,3,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+single · 3 kids · 1 earner(s) · $38.1/h · receives support,1,single,3,38.1,0,40,0,52,0,0,4106,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $7.25/h,1,married,0,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $11.36/h,1,married,0,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $20/h,1,married,0,20,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $30.8/h,1,married,0,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $32.86/h,1,married,0,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $38.1/h,1,married,0,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,married,0,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $7.25/h,1,married,0,7.25,7.25,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $11.36/h,1,married,0,11.36,11.36,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $20/h,1,married,0,20,20,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $30.8/h,1,married,0,30.8,30.8,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $32.86/h,1,married,0,32.86,32.86,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $38.1/h,1,married,0,38.1,38.1,40,40,52,0,0,0,0,0,0,0,0
+married · 0 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,married,0,38.1,38.1,34.4,34.4,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $7.25/h,1,married,1,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $11.36/h,1,married,1,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $20/h,1,married,1,20,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $30.8/h,1,married,1,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $32.86/h,1,married,1,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $38.1/h,1,married,1,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,married,1,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $7.25/h,1,married,1,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $11.36/h,1,married,1,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $20/h,1,married,1,20,20,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $30.8/h,1,married,1,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $32.86/h,1,married,1,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $38.1/h,1,married,1,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+married · 1 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,married,1,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $7.25/h,1,married,2,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $11.36/h,1,married,2,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $20/h,1,married,2,20,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $30.8/h,1,married,2,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $32.86/h,1,married,2,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $38.1/h,1,married,2,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,married,2,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $7.25/h,1,married,2,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $11.36/h,1,married,2,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $20/h,1,married,2,20,20,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $30.8/h,1,married,2,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $32.86/h,1,married,2,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $38.1/h,1,married,2,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+married · 2 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,married,2,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $7.25/h,1,married,3,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $11.36/h,1,married,3,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $20/h,1,married,3,20,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $30.8/h,1,married,3,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $32.86/h,1,married,3,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $38.1/h,1,married,3,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,married,3,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $7.25/h,1,married,3,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $11.36/h,1,married,3,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $20/h,1,married,3,20,20,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $30.8/h,1,married,3,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $32.86/h,1,married,3,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $38.1/h,1,married,3,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+married · 3 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,married,3,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $7.25/h,1,unmarried,0,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $11.36/h,1,unmarried,0,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $20/h,1,unmarried,0,20,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $30.8/h,1,unmarried,0,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $32.86/h,1,unmarried,0,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $38.1/h,1,unmarried,0,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,0,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $7.25/h,1,unmarried,0,7.25,7.25,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $11.36/h,1,unmarried,0,11.36,11.36,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $20/h,1,unmarried,0,20,20,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $30.8/h,1,unmarried,0,30.8,30.8,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $32.86/h,1,unmarried,0,32.86,32.86,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $38.1/h,1,unmarried,0,38.1,38.1,40,40,52,0,0,0,0,0,0,0,0
+unmarried · 0 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,0,38.1,38.1,34.4,34.4,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $7.25/h,1,unmarried,1,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $11.36/h,1,unmarried,1,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $20/h,1,unmarried,1,20,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $30.8/h,1,unmarried,1,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $32.86/h,1,unmarried,1,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $38.1/h,1,unmarried,1,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,1,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $7.25/h,1,unmarried,1,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $11.36/h,1,unmarried,1,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $20/h,1,unmarried,1,20,20,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $30.8/h,1,unmarried,1,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $32.86/h,1,unmarried,1,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $38.1/h,1,unmarried,1,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 1 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,1,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $7.25/h,1,unmarried,2,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $11.36/h,1,unmarried,2,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $20/h,1,unmarried,2,20,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $30.8/h,1,unmarried,2,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $32.86/h,1,unmarried,2,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $38.1/h,1,unmarried,2,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,2,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $7.25/h,1,unmarried,2,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $11.36/h,1,unmarried,2,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $20/h,1,unmarried,2,20,20,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $30.8/h,1,unmarried,2,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $32.86/h,1,unmarried,2,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $38.1/h,1,unmarried,2,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 2 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,2,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $7.25/h,1,unmarried,3,7.25,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $11.36/h,1,unmarried,3,11.36,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $20/h,1,unmarried,3,20,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $30.8/h,1,unmarried,3,30.8,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $32.86/h,1,unmarried,3,32.86,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $38.1/h,1,unmarried,3,38.1,0,40,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 1 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,3,38.1,0,34.4,0,52,0,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $7.25/h,1,unmarried,3,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $11.36/h,1,unmarried,3,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $20/h,1,unmarried,3,20,20,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $30.8/h,1,unmarried,3,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $32.86/h,1,unmarried,3,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $38.1/h,1,unmarried,3,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+unmarried · 3 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,unmarried,3,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $7.25/h,1,divorced,1,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $11.36/h,1,divorced,1,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $20/h,1,divorced,1,20,20,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $30.8/h,1,divorced,1,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $32.86/h,1,divorced,1,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $38.1/h,1,divorced,1,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+divorced · 1 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,divorced,1,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $7.25/h,1,divorced,2,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $11.36/h,1,divorced,2,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $20/h,1,divorced,2,20,20,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $30.8/h,1,divorced,2,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $32.86/h,1,divorced,2,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $38.1/h,1,divorced,2,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+divorced · 2 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,divorced,2,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $7.25/h,1,divorced,3,7.25,7.25,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $11.36/h,1,divorced,3,11.36,11.36,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $20/h,1,divorced,3,20,20,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $30.8/h,1,divorced,3,30.8,30.8,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $32.86/h,1,divorced,3,32.86,32.86,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $38.1/h,1,divorced,3,38.1,38.1,40,40,52,60,0,0,0,0,0,0,0
+divorced · 3 kids · 2 earner(s) · $38.1/h · actual average week (34.4h),1,divorced,3,38.1,38.1,34.4,34.4,52,60,0,0,0,0,0,0,0
