@@ -21,6 +21,10 @@ No build step, backend, API key or internet connection is required. For GitHub P
 - Import weighted household cohorts from CSV or JSON; export population and household forecasts and project configurations.
 - Embedded research register and historical calculation archive.
 
+## Personal budget (development preview)
+
+Import CSV/JSON, review transactions, track allowances, examine possible duplicates and recurring expenses, and simulate spending changes. Optional local screenshot OCR and PDF extraction require a one-time setup. See [BUDGET.md](BUDGET.md). No bank connections or automatic persistence. Not financial advice.
+
 ## Interface preview
 
 ### Household forecast

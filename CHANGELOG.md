@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Development preview: personal budget, transaction review, monthly allowances, spending history, possible duplicate and recurring charge observations, spending simulation, optional local OCR/PDF extraction.
+
 - Added visible educational and entertainment disclaimers to the application, documentation and project README; clarified limitations of reliance and liability. No calculation changes.
 
 ## 1.0.0 — 2026-12-09
