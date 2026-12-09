@@ -2,6 +2,8 @@
 
 An offline, open-source household economic forecasting and simulation tool. Compare conventional ownership, rental housing, and recurring-access costs using transparent, editable assumptions instead of a predetermined conclusion.
 
+> **Important disclaimer:** For educational and entertainment purposes only. Not financial, investment, tax or legal advice. Do not rely on this tool for financial decisions. See the [full disclaimer](DISCLAIMER.md).
+
 ## Quick start
 
 1. Download or clone this repository.
@@ -58,7 +60,17 @@ The original two-earner, two-child scenario at $20/hour reproduces $83,200 gross
 
 Archived source links and price benchmarks should be independently checked before research or policy use. Provider prices, national averages and hypothetical costs are mixed and labeled in the register. Historical calculations may differ from the live engine. The tax model is approximate; dependent-care credits are not implemented. National conventional costs are not geographically matched. The model does not simulate assets, debt, interest, or economic feedback. Raw Census/PUMS data must be transformed into the cohort schema; illustrative weights are not national population estimates.
 
-This project is a scenario analysis and educational tool, not financial or tax advice. The MIT license applies to the project code; third-party source data may carry their own terms.
+The MIT license applies to the project code; third-party source data may carry their own terms.
+
+## Disclaimer
+
+Household Forecast Lab is provided for educational, entertainment and hypothetical scenario-analysis purposes only. It is not financial, investment, accounting, tax or legal advice, and is not a substitute for advice from a qualified professional. Do not use its outputs as the sole basis for financial, investment, tax, legal or other consequential decisions.
+
+Calculations, forecasts and third-party data are estimates or illustrative assumptions and may contain errors, omissions, outdated information or incomplete coverage. No guarantee is made regarding accuracy, completeness, suitability or future results. Users are responsible for independently verifying inputs and outputs and obtaining appropriate professional advice before acting.
+
+The software is provided as is, without warranties, as described in the MIT license. To the extent permitted by applicable law, the authors, contributors and distributors disclaim liability for losses, damages or other claims arising from use of, inability to use, or reliance on the software, its data or its outputs. Use is at your own risk. Nothing in this notice limits liability that cannot lawfully be excluded.
+
+See [DISCLAIMER.md](DISCLAIMER.md) and [LICENSE](LICENSE).
 
 ## License
 

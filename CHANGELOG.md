@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added visible educational and entertainment disclaimers to the application, documentation and project README; clarified limitations of reliance and liability. No calculation changes.
+
 ## 1.0.0 — 2026-12-09
 
 - Initial offline household and population forecasting application.

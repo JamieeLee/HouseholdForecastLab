@@ -1,6 +1,13 @@
 HOUSEHOLD ECONOMICS & ACCESS FORECAST LAB 1.0
 Snapshot: December 9, 2026
 
+IMPORTANT DISCLAIMER
+Household Forecast Lab is provided for educational, entertainment and hypothetical scenario-analysis purposes only. It is not financial, investment, accounting, tax or legal advice, and is not a substitute for advice from a qualified professional. Do not use its outputs as the sole basis for financial, investment, tax, legal or other consequential decisions.
+
+Calculations, forecasts and third-party data are estimates or illustrative assumptions and may contain errors, omissions, outdated information or incomplete coverage. No guarantee is made regarding accuracy, completeness, suitability or future results. Users are responsible for independently verifying inputs and outputs and obtaining appropriate professional advice before acting.
+
+The software is provided as is, without warranties, as described in the MIT license. To the extent permitted by applicable law, the authors, contributors and distributors disclaim liability for losses, damages or other claims arising from use of, inability to use, or reliance on the software, its data or its outputs. Use is at your own risk. Nothing in this notice limits liability that cannot lawfully be excluded.
+
 QUICK START
 1. Extract this ZIP to a folder on your computer.
 2. Double-click Household_Forecast.html. Open it in Edge, Chrome, Firefox or another modern browser. No installation, server or internet connection is needed. If a managed browser blocks local HTML files, open the file in another permitted browser.
