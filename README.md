@@ -4,6 +4,12 @@ An offline, open-source household economic forecasting and simulation tool. Comp
 
 > **Important disclaimer:** For educational and entertainment purposes only. Not financial, investment, tax or legal advice. Do not rely on this tool for financial decisions. See the [full disclaimer](DISCLAIMER.md).
 
+## Download
+
+**[Download Household Forecast Lab 1.0.0 (ZIP)](https://github.com/JamieeLee/HouseholdForecastLab/raw/refs/heads/main/downloads/HouseholdForecastLab-1.0.0.zip)**
+
+Extract the ZIP and open `Household_Forecast.html` in your browser. No installer, account, or internet connection is required. Includes the stable application, sample data, research archive, original project, documentation, MIT license, and disclaimer. The experimental personal budget/OCR branch is not included.
+
 ## Quick start
 
 1. Download or clone this repository.
